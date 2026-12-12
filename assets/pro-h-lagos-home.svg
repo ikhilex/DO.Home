@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="120" y1="30" x2="760" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEEAFE"/>
+      <stop offset=".58" stop-color="#F7F5EF"/>
+      <stop offset="1" stop-color="#E8EEE1"/>
+    </linearGradient>
+    <linearGradient id="facade" x1="300" y1="230" x2="620" y2="525" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFAF4"/>
+      <stop offset="1" stop-color="#EAE4D8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C8E1DB"/>
+      <stop offset="1" stop-color="#83B2B0"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="450" y1="485" x2="450" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCE8D3"/>
+      <stop offset="1" stop-color="#C4D4BA"/>
+    </linearGradient>
+    <filter id="shadow" x="170" y="130" width="560" height="500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.145 0 0 0 0 0.16 0 0 0 0 0.22 0 0 0 0.16 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="700" rx="36" fill="url(#sky)"/>
+  <circle cx="711" cy="145" r="63" fill="#E4EDC3"/>
+  <path d="M0 512C142 464 261 489 389 520c149 37 317 26 511-32v212H0V512Z" fill="url(#lawn)"/>
+  <path d="M0 570c145-35 250-4 378 28 150 38 346 16 522-38v140H0V570Z" fill="#CBDCC3" fill-opacity=".72"/>
+  <ellipse cx="451" cy="552" rx="222" ry="31" fill="#34433A" fill-opacity=".12"/>
+
+  <g filter="url(#shadow)">
+    <path d="M267 266 450 119l183 147v267H267V266Z" fill="url(#facade)" stroke="#E4DED2" stroke-width="2"/>
+    <path d="m222 268 228-183 228 183-19 25-209-167-209 167-19-25Z" fill="#303448"/>
+    <path d="M254 275 450 118l196 157" stroke="#42465A" stroke-width="8" stroke-linecap="round"/>
+
+    <path d="M367 223h166v100H367z" fill="#FFFDF8"/>
+    <path d="M376 232h148v82H376z" fill="url(#glass)"/>
+    <path d="M449 232v82M376 273h148" stroke="#FFFDF8" stroke-width="7"/>
+    <path d="M350 322h200v17H350z" fill="#D6D0C4"/>
+    <path d="M365 322v43m34-43v43m34-43v43m34-43v43m34-43v43m34-43v43" stroke="#C9C2B5" stroke-width="5"/>
+    <path d="M354 364h192" stroke="#BDB6AA" stroke-width="6" stroke-linecap="round"/>
+
+    <path d="M293 382h83v82h-83zM524 382h83v82h-83z" fill="#FFFDF8"/>
+    <path d="M301 390h67v66h-67zM532 390h67v66h-67z" fill="url(#glass)"/>
+    <path d="M334.5 390v66m231-66v66" stroke="#FFFDF8" stroke-width="6"/>
+    <path d="M408 395h84v138h-84z" fill="#635343"/>
+    <path d="M416 403h68v130h-68z" fill="#74614F"/>
+    <path d="M470 468h5" stroke="#E8D8B5" stroke-width="6" stroke-linecap="round"/>
+    <path d="M267 523h366" stroke="#D8D0C2" stroke-width="4"/>
+  </g>
+
+  <g fill="#73936B">
+    <path d="M188 483c-36-17-47-51-28-76 32 6 50 38 28 76Z"/>
+    <path d="M177 458c-39-5-61-32-50-61 34-4 63 22 50 61Z"/>
+    <path d="M187 434c-25-28-23-61 3-77 28 20 31 54-3 77Z"/>
+    <path d="M712 478c-33-19-40-52-19-75 31 9 44 41 19 75Z"/>
+    <path d="M720 451c-38-8-56-37-42-64 34-1 59 27 42 64Z"/>
+    <path d="M703 430c-20-30-14-62 13-74 25 23 23 57-13 74Z"/>
+  </g>
+  <path d="M174 481v57m535-59v61" stroke="#816D54" stroke-width="9" stroke-linecap="round"/>
+  <path d="M236 537c16-16 31-16 47 0m339 0c16-16 31-16 47 0" stroke="#719267" stroke-width="7" stroke-linecap="round"/>
+
+  <g>
+    <rect x="590" y="47" width="164" height="42" rx="21" fill="#fff" fill-opacity=".94"/>
+    <circle cx="613" cy="68" r="5" fill="#79A56C"/>
+    <text x="628" y="73" fill="#414654" font-family="Arial, sans-serif" font-size="14" font-weight="700">AVAILABLE</text>
+  </g>
+
+  <g>
+    <rect x="48" y="518" width="345" height="130" rx="19" fill="#fff" fill-opacity=".97"/>
+    <text x="72" y="550" fill="#5D4BD0" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.7">FEATURED HOME</text>
+    <text x="72" y="580" fill="#171925" font-family="Arial, sans-serif" font-size="19" font-weight="700">A better place to call home</text>
+    <circle cx="78" cy="610" r="4" fill="#7865E9"/>
+    <text x="91" y="615" fill="#737586" font-family="Arial, sans-serif" font-size="13">Lagos, Nigeria</text>
+    <text x="72" y="635" fill="#737586" font-family="Arial, sans-serif" font-size="11">Contemporary residential property</text>
+  </g>
+</svg>
