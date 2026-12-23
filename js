@@ -1,4 +1,4 @@
-Const properties = [
+const properties = [
   {
     id: "3bed",
     beds: "3",
