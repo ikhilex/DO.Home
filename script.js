@@ -1,4 +1,4 @@
-const STORAGE_KEY = "daniels_homes_listings_v1";
+const STORAGE_KEY = "daniels_homes_listings_v2";
 
 const defaultProperties = [
   {
@@ -14,24 +14,27 @@ const defaultProperties = [
     caution: "₦400,000",
     service: "₦500,000",
     total: "₦5,700,000",
-    cover: "1000101405.jpg",
+    cover: "assets/31.jpg",
     photos: [
-      { src: "1000101405.jpg", label: "Front Exterior & Balcony" },
-      { src: "1000101390.jpg", label: "Living Room View 1" },
-      { src: "1000101393.jpg", label: "Living Room View 2" },
-      { src: "1000101391.jpg", label: "Living Room View 3" },
-      { src: "1000101394.jpg", label: "Living Room View 4" },
-      { src: "1000101407.jpg", label: "Living Room View 5" },
-      { src: "1000101387.jpg", label: "Bedroom with Wardrobe 1" },
-      { src: "1000101388.jpg", label: "Bedroom View 2" },
-      { src: "1000101389.jpg", label: "Bedroom with Wardrobe 3" },
-      { src: "1000101406.jpg", label: "Bathroom Rain Shower" },
-      { src: "1000101403.jpg", label: "Toilet, Sink & Water Heater" },
-      { src: "1000101396.jpg", label: "Kitchen View 1" },
-      { src: "1000101397.jpg", label: "Kitchen View 2" },
-      { src: "1000101402.jpg", label: "Compound Walkway & Water Tank" },
-      { src: "assets/3bed-15.jpg", label: "Additional Photo" },
-      { src: "assets/3bed-16.jpg", label: "Additional Photo" }
+      { src: "assets/31.jpg", label: "Front Exterior & Balcony" },
+      { src: "assets/35.jpg", label: "Living Room View 1" },
+      { src: "assets/36.jpg", label: "Living Room View 2" },
+      { src: "assets/38.jpg", label: "Living Room View 3" },
+      { src: "assets/39.jpg", label: "Living Room View 4" },
+      { src: "assets/25.jpg", label: "Living Room / Hallway View" },
+      { src: "assets/26.jpg", label: "Bedroom / Hallway View" },
+      { src: "assets/27.jpg", label: "Bedroom View 1" },
+      { src: "assets/22.jpg", label: "Bedroom with Wardrobe 1" },
+      { src: "assets/32.jpg", label: "Bedroom with Wardrobe 2" },
+      { src: "assets/34.jpg", label: "Bedroom View 3" },
+      { src: "assets/23.jpg", label: "Bathroom Glass Shower" },
+      { src: "assets/24.jpg", label: "Bathroom Rain Shower" },
+      { src: "assets/33.jpg", label: "Bathroom / Glass Shower" },
+      { src: "assets/37.jpg", label: "Toilet, Sink & Water Heater" },
+      { src: "assets/29.jpg", label: "Kitchen View 1" },
+      { src: "assets/30.jpg", label: "Kitchen View 2" },
+      { src: "assets/28.jpg", label: "Compound Walkway & Exterior" },
+      { src: "assets/40.jpg", label: "Additional Interior View" }
     ]
   },
   {
@@ -47,24 +50,21 @@ const defaultProperties = [
     caution: "₦250,000",
     service: "₦500,000",
     total: "₦3,750,000",
-    cover: "1000101438.jpg",
+    cover: "assets/12.jpg",
     photos: [
-      { src: "1000101438.jpg", label: "Living Room & Recessed Ceiling" },
-      { src: "1000101437.jpg", label: "Living Room Window View" },
-      { src: "1000101431.jpg", label: "Living Room Ceiling & Door" },
-      { src: "1000101436.jpg", label: "Bedroom with Wardrobe 1" },
-      { src: "1000101432.jpg", label: "Bedroom with Wardrobe 2" },
-      { src: "1000101439.jpg", label: "Glass Shower & Sink" },
-      { src: "1000101433.jpg", label: "Rain Shower Close-Up" },
-      { src: "1000101434.jpg", label: "Glass Shower Stall" },
-      { src: "1000101435.jpg", label: "Toilet & Pedestal Sink" },
-      { src: "1000101440.jpg", label: "Kitchen Cabinets & Sink" },
-      { src: "assets/2bed-11.jpg", label: "Additional Photo" },
-      { src: "assets/2bed-12.jpg", label: "Additional Photo" },
-      { src: "assets/2bed-13.jpg", label: "Additional Photo" },
-      { src: "assets/2bed-14.jpg", label: "Additional Photo" },
-      { src: "assets/2bed-15.jpg", label: "Additional Photo" },
-      { src: "assets/2bed-16.jpg", label: "Additional Photo" }
+      { src: "assets/12.jpg", label: "Front Exterior & Gate" },
+      { src: "assets/13.jpg", label: "Living Room View 1" },
+      { src: "assets/14.jpg", label: "Living Room View 2" },
+      { src: "assets/16.jpg", label: "Living Room Wide View" },
+      { src: "assets/18.jpg", label: "Living Room / Ceiling View" },
+      { src: "assets/15.jpg", label: "Bedroom View 1" },
+      { src: "assets/20.jpg", label: "Bedroom with Wardrobe 1" },
+      { src: "assets/22.jpg", label: "Bedroom with Wardrobe 2" },
+      { src: "assets/19.jpg", label: "Toilet & Pedestal Sink" },
+      { src: "assets/23.jpg", label: "Glass Shower & Sink" },
+      { src: "assets/24.jpg", label: "Rain Shower Close-Up" },
+      { src: "assets/17.jpg", label: "Kitchen Cabinets View 1" },
+      { src: "assets/21.jpg", label: "Kitchen Wide View" }
     ]
   },
   {
@@ -80,24 +80,19 @@ const defaultProperties = [
     caution: "₦300,000",
     service: "₦500,000",
     total: "₦2,960,000",
-    cover: "1000101418.jpg",
+    cover: "assets/1.jpg",
     photos: [
-      { src: "1000101418.jpg", label: "Parlor & Window View" },
-      { src: "1000101415.jpg", label: "Parlor Ceiling & Doors" },
-      { src: "1000101426.jpg", label: "Bedroom with Wardrobe 1" },
-      { src: "1000101425.jpg", label: "Bedroom View 2" },
-      { src: "1000101424.jpg", label: "Bedroom with Windows" },
-      { src: "1000101413.jpg", label: "Bedroom Wardrobe & Doors" },
-      { src: "1000101414.jpg", label: "Bedroom Looking to Parlor" },
-      { src: "1000101419.jpg", label: "Toilet, Sink & Water Heater" },
-      { src: "1000101417.jpg", label: "Glass Shower Enclosure" },
-      { src: "1000101420.jpg", label: "Rain Shower Detail" },
-      { src: "1000101423.jpg", label: "Kitchen Cabinets & Door" },
-      { src: "1000101422.jpg", label: "Kitchen Sink & Window" },
-      { src: "1000101416.jpg", label: "Double Kitchen Sink" },
-      { src: "1000101412.jpg", label: "Compound Driveway & Water Tower" },
-      { src: "1000100249.png", label: "Building Exterior & Gate" },
-      { src: "assets/1bed-16.jpg", label: "Additional Photo" }
+      { src: "assets/1.jpg", label: "Building Exterior & Gate" },
+      { src: "assets/2.jpg", label: "Living Room / Parlor" },
+      { src: "assets/3.jpg", label: "Bedroom with Wardrobe 1" },
+      { src: "assets/4.jpg", label: "Bedroom Wardrobe & Doors" },
+      { src: "assets/5.jpg", label: "Bedroom with Windows" },
+      { src: "assets/6.jpg", label: "Toilet, Sink & Water Heater" },
+      { src: "assets/7.jpg", label: "Glass Shower & Sink" },
+      { src: "assets/8.jpg", label: "Kitchen Cabinets & Door" },
+      { src: "assets/9.jpg", label: "Kitchen Cabinets & Countertop" },
+      { src: "assets/10.jpg", label: "Double Kitchen Sink & Window" },
+      { src: "assets/11.jpg", label: "Compound Driveway & Exterior" }
     ]
   }
 ];
@@ -138,7 +133,7 @@ function renderListings(filter = currentFilter) {
   container.innerHTML = items.map(p => `
     <article class="property-card">
       <div class="property-thumb">
-        <img src="${p.cover}" alt="${p.title}" onerror="this.onerror=null;this.src='1000100249.png'" />
+        <img src="${p.cover}" alt="${p.title}" onerror="this.onerror=null;this.src='assets/1.jpg'" />
         <span class="property-badge">${p.badge}</span>
       </div>
       <div class="property-body">
@@ -174,7 +169,7 @@ function openGallery(id) {
   document.getElementById('galleryTitle').textContent = `${prop.title} — Photo Gallery`;
   document.getElementById('galleryGrid').innerHTML = prop.photos.map(ph => `
     <div class="gallery-slot">
-      <img src="${ph.src}" alt="${ph.label}" onerror="this.onerror=null;this.src='1000100249.png'" />
+      <img src="${ph.src}" alt="${ph.label}" onerror="this.onerror=null;this.src='assets/1.jpg'" />
       <div class="gallery-caption">${ph.label}</div>
     </div>
   `).join('');

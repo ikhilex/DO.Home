@@ -1,0 +1,14 @@
+# Environment / secret files
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
+
+# Extra WhatsApp files
+WhatsApp Image*.jpg
