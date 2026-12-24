@@ -251,10 +251,58 @@
       <div>
         <div class="brand-title"><span class="lime">DANIELS</span><span class="cyan">Homes</span> <span style="font-size:0.75rem; color:#D7E3F2; letter-spacing:0.15em;">LIMITED</span></div>
         <p class="footer-text">Verified residential apartments with transparent fee breakdowns and dedicated support across Nigeria.</p>
+<<<<<<< HEAD
+      </div>
+      <button class="admin-btn" onclick="openAdmin()">Admin</button>
+=======
       </div>
       <button class="admin-btn" onclick="openAdmin()">Admin</button>
     </div>
   </footer>
+
+  <!-- Photo Gallery Lightbox Modal -->
+  <div id="galleryModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('galleryModal')">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="galleryTitle">Photo Gallery</h3>
+        <button class="modal-close" onclick="closeModal('galleryModal')">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Portal Modal (Direct Typing Editor) -->
+  <div id="adminModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('adminModal')">
+    <div class="modal-box" style="max-width:780px;">
+      <div class="modal-header">
+        <h3>Admin Portal — Direct Listing Editor</h3>
+        <button class="modal-close" onclick="closeModal('adminModal')">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="adminLogin">
+          <div class="form-group">
+            <label for="adminPass">Enter Admin Password</label>
+            <input id="adminPass" type="password" class="form-control" placeholder="Password" onkeydown="if(event.key==='Enter') loginAdmin()" />
+          </div>
+          <button class="btn btn-lime" onclick="loginAdmin()">Unlock Dashboard</button>
+          <p id="adminErr" style="color:#ff6b6b; margin-top:10px; font-size:0.9rem; display:none;">Incorrect password.</p>
+        </div>
+        <div id="adminPanel" style="display:none;">
+          <p style="color:var(--lime); font-weight:700; margin-bottom:6px;">✓ Signed in as Admin</p>
+          <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:18px;">Type directly into any field below to update your listings live on this website. Changes are saved in your browser.</p>
+          <div id="adminEditorList"></div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;">
+            <button class="btn btn-lime" onclick="saveAdminChanges()">Save Changes</button>
+            <button class="btn btn-slate" onclick="resetAdminDefaults()">Reset to Default</button>
+          </div>
+          <p id="adminSaveMsg" style="color:var(--lime); font-size:0.9rem; font-weight:600; margin-top:10px; display:none;"></p>
+        </div>
+      </div>
+>>>>>>> 910e18f (update Danieel Home Limited website tofinal version)
+    </div>
+  </div>
 
   <!-- Photo Gallery Lightbox Modal -->
   <div id="galleryModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('galleryModal')">
