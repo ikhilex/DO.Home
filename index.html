@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daniels Homes Limited | Verified Residential Properties</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Daniels Homes Limited | Quality Homes. Honest Pricing.</title>
+  <meta name="description" content="Daniels Homes Limited offers verified 1, 2, and 3 bedroom residential apartments in Sangotedo and Oribanwa Phase 2, Lagos with 100% upfront fee transparency." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -16,7 +17,7 @@
     <div class="nav-inner">
       <div class="brand" onclick="switchSection('services')">
         <div class="brand-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#66CC00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5BC236" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
             <path d="M3 10.5L12 3l9 7.5"></path>
             <path d="M5 9.5V20h14V9.5"></path>
           </svg>
@@ -43,10 +44,15 @@
       <div class="hero-grid">
         <div class="hero-copy">
           <span class="eyebrow"><span class="eyebrow-dot"></span> Daniels Homes Limited</span>
-          <h1 class="hero-headline">Make Your Next Move the <span class="lime">Best</span> <span class="cyan">Move.</span></h1>
+          <h1 class="hero-headline"><span class="lime">Quality</span> Homes.<br /><span class="cyan">Honest Pricing.</span></h1>
+          <p class="hero-sub">Verified 1, 2, and 3 bedroom residential apartments in Sangotedo and Oribanwa Phase 2, Lagos—with upfront fee breakdowns and zero hidden surprises.</p>
+          <div class="hero-actions">
+            <button class="btn btn-lime" onclick="switchSection('houses')">Explore Our Houses</button>
+            <button class="btn btn-slate" onclick="switchSection('talk')">Let's Talk</button>
+          </div>
         </div>
         <div class="hero-art-box">
-          <img src="assets/over.jpg" alt="Contemporary residential property by Daniels Homes Limited" onerror="this.src='1000100249.png'" />
+          <img src="assets/over.jpg" alt="Contemporary residential property by Daniels Homes Limited" onerror="this.onerror=null;this.src='1000100249.png'" />
           <div class="floating-chip">✓ Verified Residential Homes</div>
         </div>
       </div>
@@ -57,8 +63,8 @@
           <div class="stat-label">Upfront Fee Transparency</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val cyan">16</div>
-          <div class="stat-label">Photo Slots Per Unit</div>
+          <div class="stat-val cyan">All</div>
+          <div class="stat-label">Room Photo Galleries</div>
         </div>
         <div class="stat-card">
           <div class="stat-val">Direct</div>
@@ -142,7 +148,7 @@
         </div>
 
         <div class="founder-card">
-          <img class="founder-photo" src="assets/daniel-ogudugu-award.jpg" alt="Daniel Ogudugu - Founder & CEO, Daniels Homes Limited" onerror="this.src='1000100249.png'" />
+          <img class="founder-photo" src="assets/daniel-ogudugu-award.jpg" alt="Daniel Ogudugu - Founder & CEO, Daniels Homes Limited" onerror="this.onerror=null;this.src='1000100249.png'" />
           <div class="founder-body">
             <h3>Daniel Ogudugu</h3>
             <div class="founder-role">Founder &amp; CEO • Daniels Homes Limited &amp; Geovina Hotel &amp; Suites</div>
@@ -196,7 +202,7 @@
           <div class="contact-item">
             <div>
               <h4>WhatsApp &amp; Telephone</h4>
-              <p><a href="https://wa.me/2348062217777" target="_blank">+234 806 221 7777</a></p>
+              <p><a href="https://wa.me/2348062217777" target="_blank" rel="noopener noreferrer">+234 806 221 7777</a></p>
             </div>
           </div>
           <div class="contact-item">
@@ -211,7 +217,7 @@
               <p>Mon – Sat: 9:00 AM – 6:00 PM</p>
             </div>
           </div>
-          <a class="btn btn-lime" style="width:100%; margin-top:8px;" href="https://wa.me/2348062217777?text=Hello%20Daniels%20Homes%20Limited%2C%20I%20would%20like%20to%20inquire%20about%20an%20available%20apartment." target="_blank">Chat on WhatsApp</a>
+          <a class="btn btn-lime" style="width:100%; margin-top:8px;" href="https://wa.me/2348062217777?text=Hello%20Daniels%20Homes%20Limited%2C%20I%20would%20like%20to%20inquire%20about%20an%20available%20apartment." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
         </div>
 
         <div class="contact-panel">
@@ -227,11 +233,7 @@
             </div>
             <div class="form-group">
               <label for="inqUnit">Interested Apartment</label>
-              <select id="inqUnit" class="form-control">
-                <option value="3 Bedroom - Sangotedo (₦5.7M)">3 Bedroom - Sangotedo (₦5,700,000)</option>
-                <option value="2 Bedroom - Oribanwa Phase 2 (₦3.75M)">2 Bedroom - Oribanwa Phase 2 (₦3,750,000)</option>
-                <option value="1 Bedroom - Oribanwa Phase 2 (₦2.96M)">1 Bedroom - Oribanwa Phase 2 (₦2,960,000)</option>
-              </select>
+              <select id="inqUnit" class="form-control"></select>
             </div>
             <div class="form-group">
               <label for="inqMsg">Message</label>
@@ -258,7 +260,7 @@
   <div id="galleryModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('galleryModal')">
     <div class="modal-box">
       <div class="modal-header">
-        <h3 id="galleryTitle">Apartment Photos (16 Slots)</h3>
+        <h3 id="galleryTitle">Photo Gallery</h3>
         <button class="modal-close" onclick="closeModal('galleryModal')">&times;</button>
       </div>
       <div class="modal-body">
@@ -267,31 +269,31 @@
     </div>
   </div>
 
-  <!-- Admin Portal Modal -->
+  <!-- Admin Portal Modal (Direct Typing Editor) -->
   <div id="adminModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('adminModal')">
-    <div class="modal-box" style="max-width:650px;">
+    <div class="modal-box" style="max-width:780px;">
       <div class="modal-header">
-        <h3>Admin Portal — Daniels Homes Limited</h3>
+        <h3>Admin Portal — Direct Listing Editor</h3>
         <button class="modal-close" onclick="closeModal('adminModal')">&times;</button>
       </div>
       <div class="modal-body">
         <div id="adminLogin">
           <div class="form-group">
             <label for="adminPass">Enter Admin Password</label>
-            <input id="adminPass" type="password" class="form-control" placeholder="Password" />
+            <input id="adminPass" type="password" class="form-control" placeholder="Password" onkeydown="if(event.key==='Enter') loginAdmin()" />
           </div>
           <button class="btn btn-lime" onclick="loginAdmin()">Unlock Dashboard</button>
           <p id="adminErr" style="color:#ff6b6b; margin-top:10px; font-size:0.9rem; display:none;">Incorrect password.</p>
         </div>
         <div id="adminPanel" style="display:none;">
-          <p style="color:var(--lime); font-weight:700; margin-bottom:14px;">✓ Signed in as Admin</p>
-          <div style="background:var(--bg-dark); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:14px;">
-            <h4 style="margin-bottom:8px;">Active Listings Summary</h4>
-            <p style="color:var(--text-muted); font-size:0.9rem;">• 3 Bedroom (Sangotedo) — Total: ₦5,700,000</p>
-            <p style="color:var(--text-muted); font-size:0.9rem;">• 2 Bedroom (Oribanwa Phase 2) — Total: ₦3,750,000</p>
-            <p style="color:var(--text-muted); font-size:0.9rem;">• 1 Bedroom (Oribanwa Phase 2) — Total: ₦2,960,000</p>
+          <p style="color:var(--lime); font-weight:700; margin-bottom:6px;">✓ Signed in as Admin</p>
+          <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:18px;">Type directly into any field below to update your listings live on this website. Changes are saved in your browser.</p>
+          <div id="adminEditorList"></div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;">
+            <button class="btn btn-lime" onclick="saveAdminChanges()">Save Changes</button>
+            <button class="btn btn-slate" onclick="resetAdminDefaults()">Reset to Default</button>
           </div>
-          <p style="color:var(--text-muted); font-size:0.85rem;">Contact wired to: <strong>Danielshomes3@gmail.com</strong> | <strong>+234 806 221 7777</strong></p>
+          <p id="adminSaveMsg" style="color:var(--lime); font-size:0.9rem; font-weight:600; margin-top:10px; display:none;"></p>
         </div>
       </div>
     </div>
